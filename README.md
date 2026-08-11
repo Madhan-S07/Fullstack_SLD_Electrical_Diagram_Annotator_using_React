@@ -160,6 +160,6 @@ Every run produces:
 
 ---
 
-## License
+## Demo Video
 
-Add your license of choice here (e.g. MIT) before publishing.
+<video src="YOUR_VIDEO_URL" controls width="800"></video>

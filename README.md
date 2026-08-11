@@ -162,5 +162,4 @@ Every run produces:
 
 ## Demo Video
 
-<video src="https://drive.google.com/file/d/1ae1h-UBlHh_e5KHQ-pyYXQXmJRqtcBuD/view?usp=drivesdk" controls width="800"></video>
 

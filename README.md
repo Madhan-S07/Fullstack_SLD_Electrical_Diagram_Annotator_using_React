@@ -162,5 +162,5 @@ Every run produces:
 
 ## Demo Video
 
-<video src="C:\Users\Madhan\Downloads\SLD Auto Annotator sample -video (2).mp4" controls width="800"></video>
+<video src="https://drive.google.com/file/d/1ae1h-UBlHh_e5KHQ-pyYXQXmJRqtcBuD/view?usp=drivesdk" controls width="800"></video>
 

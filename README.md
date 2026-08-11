@@ -162,4 +162,5 @@ Every run produces:
 
 ## Demo Video
 
-<video src="YOUR_VIDEO_URL" controls width="800"></video>
+<video src="C:\Users\Madhan\Downloads\SLD Auto Annotator sample -video (2).mp4" controls width="800"></video>
+
